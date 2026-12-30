@@ -13,9 +13,7 @@
   var MOUSE_DIST = 160;
 
   function isDark() {
-    var attr = document.documentElement.getAttribute("data-theme");
-    if (attr) return attr === "dark";
-    return window.matchMedia("(prefers-color-scheme: dark)").matches;
+    return document.documentElement.getAttribute("data-theme") === "dark";
   }
 
   function colors() {
