@@ -95,6 +95,7 @@ def render_inline(text):
     text = re.sub(r"`([^`]+)`", r"<code>\1</code>", text)
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", r"<em>\1</em>", text)
+    text = re.sub(r"!\[([^\]]*)\]\(([^)]+)\)", r'<img src="\2" alt="\1" loading="lazy">', text)
     text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', text)
     return text
 
@@ -219,6 +220,11 @@ def format_date(iso_date):
     return dt.strftime("%b %-d, %Y") if sys.platform != "win32" else dt.strftime("%b %d, %Y")
 
 
+def feed_html(html, home):
+    """Feed readers can't resolve ../ paths, so give them full URLs."""
+    return re.sub(r'(src|href)="\.\./', lambda m: f'{m.group(1)}="{home}', html)
+
+
 def rfc822(dt):
     return dt.strftime("%a, %d %b %Y %H:%M:%S +0000")
 
@@ -307,7 +313,7 @@ def write_rss(site, home, published):
             f"      <link>{escape(url)}</link>\n"
             f"      <pubDate>{pub}</pubDate>\n"
             f"      <guid>{escape(url)}</guid>\n"
-            f"      <description>{escape(p['content_html'])}</description>\n"
+            f"      <description>{escape(feed_html(p['content_html'], home))}</description>\n"
             "    </item>"
         )
     rss = (
@@ -336,7 +342,7 @@ def write_json_feed(site, home, published):
             "title": p["title"],
             "date_published": f"{p['date']}T00:00:00Z",
             "summary": p["summary"],
-            "content_html": p["content_html"],
+            "content_html": feed_html(p["content_html"], home),
         })
     feed = {
         "version": "https://jsonfeed.org/version/1.1",

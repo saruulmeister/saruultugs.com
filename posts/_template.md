@@ -30,6 +30,8 @@ Or:
 1. numbered
 2. steps
 
+![Describe the photo](../images/posts/your-slug/photo.jpg)
+
 ## A subheading
 
 > A blockquote, if you want one.

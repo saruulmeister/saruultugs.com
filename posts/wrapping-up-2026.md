@@ -15,6 +15,10 @@ I also think giving back as a teacher is the best contribution I can make to Mon
 
 I've learned a lot from working with the students, and from getting back to topics I had almost forgotten. I always do some review so everything stays fresh in my mind. The academic environment is so healthy too, but I'll say more about that in future blogs.
 
+![A class photo with students at AUM, most of them holding small boxes of chocolate](../images/posts/wrapping-up-2026/students.jpg)
+
+![Six people on stage at a New Year award ceremony, one holding a certificate](../images/posts/wrapping-up-2026/award.jpg)
+
 # Building products for the Mongolian market
 
 I've also been trying to launch products in the Mongolian market, from a hospitality application to a real estate agent.
@@ -23,9 +27,13 @@ The main thing I learned is that in this big AI era, you have to deliver very fa
 
 Right now I'm working on the real estate one: a good AI-based real estate assistant for the Mongolian market. It's totally free at the moment, and I hope people will benefit from it.
 
+![Talbai, a real estate website with apartment listings and prices beside a map of Ulaanbaatar](../images/posts/wrapping-up-2026/talbai.webp)
+
 # Predicting farmland yield from space
 
 Since I'm really into academic research, I've started working on a farmland yield prediction model. It uses a lot of images, soil condition data and temperature data, all captured by satellites in space. It's going very well so far, and hopefully we'll have some paper-level research to show for it.
+
+![Bar chart of forecast error from 2019 to 2025. The 31 July model has a lower error than the soum past average in 5 of 7 years, all except 2020 and 2022](../images/posts/wrapping-up-2026/yield-model.png)
 
 # What's next: 2027 and a childhood dream
 
@@ -35,6 +43,8 @@ But I'm also really into an active lifestyle, and I've been passionate about swi
 
 That means getting serious about a training plan, diet and everything. I'll post updates here, so please stick with me.
 
+![Running in a 21 km race](../images/posts/wrapping-up-2026/running.jpg)
+
 # Happy New Year!
 
 To wrap up, I wish everyone a Happy New Year! As the new year starts, I encourage you guys to work on something, both with and without the help of AI.
@@ -42,3 +52,5 @@ To wrap up, I wish everyone a Happy New Year! As the new year starts, I encourag
 I know there are different opinions about AI. My stance is that we should benefit from it and adapt ourselves to it. That's also something I learned this year.
 
 See you in the next one!
+
+![A selfie with a peace sign](../images/posts/wrapping-up-2026/selfie.jpg)

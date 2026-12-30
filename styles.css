@@ -255,6 +255,14 @@ a:hover { color: var(--accent); }
 .post-meta a { border-bottom: none; color: var(--text-muted); }
 .post-meta a:hover { color: var(--accent); }
 
+article p > img {
+  display: block;
+  max-width: 100%;
+  max-height: 600px;
+  margin: 28px auto;
+  border-radius: 12px;
+}
+
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
