@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /posts/_template.md
+Sitemap: https://REPLACE-WITH-YOUR-DOMAIN.com/sitemap.xml

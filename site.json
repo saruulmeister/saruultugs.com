@@ -1,0 +1,8 @@
+{
+  "title": "Saruultugs Batbayar",
+  "description": "Notes on data science, statistics teaching, and building data-driven products in Mongolia.",
+  "author": "Saruultugs Batbayar",
+  "home_page_url": "https://saruultugs.com/",
+  "social_image": "images/profile.jpg",
+  "_comment": "Update home_page_url to your real domain before deploying — it is used to build every link, id, and guid in feed.xml, feed.json, the og:/twitter: social preview tags, and sitemap.xml."
+}
