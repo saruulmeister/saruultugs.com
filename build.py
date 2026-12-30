@@ -83,6 +83,7 @@ POST_SHELL = """<!DOCTYPE html>
 </div>
 <script src="../script.js?v=3"></script>
 <script src="../particles.js?v=3"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "50faf67bbcef481c8988f49f79e6611f"}}'></script>
 </body>
 </html>
 """
