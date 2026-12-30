@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Saruultugs Batbayar</title>
-    <link>https://REPLACE-WITH-YOUR-DOMAIN.com/</link>
+    <link>https://saruultugs.com/</link>
     <description>Notes on data science, statistics teaching, and building data-driven products in Mongolia.</description>
-    <atom:link href="https://REPLACE-WITH-YOUR-DOMAIN.com/feed.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://saruultugs.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:31:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:53:17 +0000</lastBuildDate>
 
     <item>
       <title>Wrapping up 2026</title>
-      <link>https://REPLACE-WITH-YOUR-DOMAIN.com/posts/wrapping-up-2026.html</link>
+      <link>https://saruultugs.com/posts/wrapping-up-2026.html</link>
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://REPLACE-WITH-YOUR-DOMAIN.com/posts/wrapping-up-2026.html</guid>
+      <guid>https://saruultugs.com/posts/wrapping-up-2026.html</guid>
       <description>      &lt;p&gt;Hey guys, this is my very first blog! I&amp;#x27;m Saruultugs Batbayar, 25 years old, a researcher and instructor who is really into data stuff. Since we&amp;#x27;re wrapping up the year, I want to do a quick recap of what I&amp;#x27;ve been doing and what I&amp;#x27;m planning to do next.&lt;/p&gt;
       &lt;h2&gt;Back to my roots at AUM&lt;/h2&gt;
       &lt;p&gt;AUM is where I got my bachelor&amp;#x27;s, and it has always felt like home. After getting my master&amp;#x27;s from the University of Rochester in the States, it was time to go back home and serve there. My teachers Robert and Bayaraa welcomed me so warmly (big shoutout to them!) and gave me a working environment where I can focus on my research and the individual projects that help my research career.&lt;/p&gt;

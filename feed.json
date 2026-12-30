@@ -2,12 +2,12 @@
   "version": "https://jsonfeed.org/version/1.1",
   "title": "Saruultugs Batbayar",
   "description": "Notes on data science, statistics teaching, and building data-driven products in Mongolia.",
-  "home_page_url": "https://REPLACE-WITH-YOUR-DOMAIN.com/",
-  "feed_url": "https://REPLACE-WITH-YOUR-DOMAIN.com/feed.json",
+  "home_page_url": "https://saruultugs.com/",
+  "feed_url": "https://saruultugs.com/feed.json",
   "items": [
     {
-      "id": "https://REPLACE-WITH-YOUR-DOMAIN.com/posts/wrapping-up-2026.html",
-      "url": "https://REPLACE-WITH-YOUR-DOMAIN.com/posts/wrapping-up-2026.html",
+      "id": "https://saruultugs.com/posts/wrapping-up-2026.html",
+      "url": "https://saruultugs.com/posts/wrapping-up-2026.html",
       "title": "Wrapping up 2026",
       "date_published": "2026-12-30T00:00:00Z",
       "summary": "My very first blog. A quick recap of what I did this year and what I'm planning for 2027.",
